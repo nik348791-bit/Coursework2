@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Магазин гаджетів — FoxTech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=6">
+</head>
+<body>
+  <main class="wrap shop">
+    <aside class="sidebar">
+      <nav id="categories" class="cat-list" aria-label="Категорії"></nav>
+    </aside>
+    <section class="content">
+      <div id="banner" class="banner" hidden></div>
+      <div class="list-head">
+        <h1 id="list-title">Усі товари</h1>
+        <select id="sort" aria-label="Сортування">
+          <option value="default">За замовчуванням</option>
+          <option value="price_asc">Спочатку дешевші</option>
+          <option value="price_desc">Спочатку дорожчі</option>
+          <option value="name">За назвою</option>
+        </select>
+      </div>
+      <p id="result-info" class="result-info muted"></p>
+      <div id="products" class="grid"></div>
+    </section>
+  </main>
+  <script src="/js/app.js?v=6"></script>
+  <script src="/js/catalog.js?v=6"></script>
+</body>
+</html>
